@@ -26,6 +26,14 @@ I am a Computer Science student who enjoys building clean, responsive, and user-
 
 ---
 
+## 💻 Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,nodejs,express,mongodb,mysql,python,java,cpp,git,github,vscode&theme=light&perline=8" />
+</p>
+
+---
+
 ## 👨‍💻 Developer Profile
 
 ```javascript
