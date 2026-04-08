@@ -1,12 +1,16 @@
 <p align="center">
-  <img src="YOUR_BANNER_IMAGE_LINK" alt="Banner" width="100%" />
+  <img src="assets/images/banner.png" alt="Banner" width="100%" />
 </p>
 
 <h1 align="center">MD. Sanowar Hossain Shoyon</h1>
-<h3 align="center">Python Research Enthusiast | Frontend Web Developer</h3>
+<h3 align="center">Python Research Enthusiast | Full Stack Web Developer</h3>
 
 <p align="center">
-  <img src="assets/programmingGig.gif">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Building+clean+and+responsive+web+applications;Exploring+Next.js+and+modern+React;Working+with+JavaScript,+Tailwind+CSS,+and+DaisyUI;Learning+backend+and+full-stack+development" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="assets/images/programmingGig.gif" alt="Programming GIF" width="250" />
 </p>
 
 ---
